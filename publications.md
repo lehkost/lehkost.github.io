@@ -26,8 +26,9 @@ title: Publications
 -   Frank Fischer, Francesca Morselli, Femmy Admiraal, Andrea Scharnhorst,
     Edward J. Gray, Georgios Artopoulos, Matej Ďurčo, Agiatis Benardou,
     Tibor Kálmán, Marianne Huang, Almila Akdag (eds.):
-    [**Interfaces.**](https://pure.knaw.nl/portal/en/publications/dariah-annual-event-2021-interfaces-book-of-abstracts)
-    DARIAH Annual Event 2021. Book of Abstracts.
+    [**DARIAH Annual Event 2021: »Interfaces«.**](https://pure.knaw.nl/portal/en/publications/dariah-annual-event-2021-interfaces-book-of-abstracts)
+    7--9 September 2021. Book of Abstracts.
+    Royal Netherlands Academy of Arts and Sciences.
 -   Frank Fischer, Marina Akimova, Boris Orekhov (eds.): [**Moscow
     Formalism and Literary
     History.**](https://www.degruyter.com/journal/key/jlt/13/1/html)
@@ -76,11 +77,29 @@ title: Publications
 
 #### 2026
 
+-   Dîlan Canan Çakir, Frank Fischer: **»\[E\]s gilt hier Menschenrettung!«
+    Überschwemmungs- und Hochwasserszenarien in deutschsprachigen Einaktern
+    um 1800.** In: Katharina Fürholzer, Marcella Fassio (eds.):
+    Klima-Literatur im Wandel der Zeit. Der literarische Kanon aus
+    Perspektive des Ecocriticism. Bielefeld: transcript 2026,
+    pp. 163–184.
 -   Dîlan Canan Çakir, Viktor J. Illmer, Frank Fischer:
     **[May Ayim in der Wikipedia. Digitale Präsenz unter den Bedingungen verteilter Kuratierung.](https://muse.jhu.edu/article/1004419)**
     \[May Ayim in Wikipedia: Digital Presence under the Conditions of Distributed Curation.\]
-    In: Monatshefte. Vol. 118, no. 3 (2026), pp. 404–424.
+    In: Monatshefte. Vol. 118, No. 3 (2026), pp. 404–424.
     ([doi:10.3368/m.118.3.404](https://doi.org/10.3368/m.118.3.404))
+-   Luca Giovannini, Henny Sluyter-Gäthje, Daniil Skorinkin, Peer Trilcke,
+    Ingo Börner, Frank Fischer, Tabeer Khilji: **A Decade in Drama Research:
+    Data Mining the DraCor Bibliography (2015–2025).**
+    In: DH2026: »Engagement«. 27--31 July 2026. Daejeon, South Korea.
+    Book of Abstracts, pp. 515--519.
+    ([doi:10.5281/zenodo.22656106](https://doi.org/10.5281/zenodo.22656106))
+-   Lisa Poggel, Laura Untner, Viktor J. Illmer, Jonas Rohe, Frank Fischer:
+    **Canons of World Literature Contextualised: Introducing Canon Shelf and
+    Canon Curator.**
+    In: DH2026: »Engagement«. 27--31 July 2026. Daejeon, South Korea.
+    Book of Abstracts, pp. 585--589.
+    ([doi:10.5281/zenodo.21711390](https://doi.org/10.5281/zenodo.21711390))
 -   Frank Fischer, Yashee Singh, Janis Dähne, Sascha Heße, Paul Molitor,
     Marcus Pöckelmann, Jörg Ritter, Sandra Balck, Brigitte Grote, Steffen
     Frenzel, Manfred Stede: **COMUTE in Action: Usage Scenarios for Comparing
@@ -88,24 +107,12 @@ title: Publications
     In: DH2026: »Engagement«. 27--31 July 2026. Daejeon, South Korea.
     Book of Abstracts, pp. 614--616.
     ([doi:10.5281/zenodo.21659602](https://doi.org/10.5281/zenodo.21659602))
--   Lisa Poggel, Laura Untner, Viktor J. Illmer, Jonas Rohe, Frank Fischer:
-    **Canons of World Literature Contextualised: Introducing Canon Shelf and
-    Canon Curator.**
-    In: DH2026: »Engagement«. 27--31 July 2026. Daejeon, South Korea.
-    Book of Abstracts, pp. 585--589.
-    ([doi:10.5281/zenodo.21711390](https://doi.org/10.5281/zenodo.21711390))
 -   Peer Trilcke, Sören Barkey, Ingo Börner, Carsten Milling, Mareike
     Schumacher, Daniil Skorinkin, Henny Sluyter-Gäthje, Clara Funk, Mark
     Schwindt, Anna Busch, Frank Fischer, Luca Giovannini, Clara Helmig:
     **Introducing EcoCor: An Open Infrastructure for Digital Ecocriticism.**
     In: DH2026: »Engagement«. 27--31 July 2026. Daejeon, South Korea.
     Book of Abstracts, pp. 717--721.
-    ([doi:10.5281/zenodo.22656106](https://doi.org/10.5281/zenodo.22656106))
--   Luca Giovannini, Henny Sluyter-Gäthje, Daniil Skorinkin, Peer Trilcke,
-    Ingo Börner, Frank Fischer, Tabeer Khilji: **A Decade in Drama Research:
-    Data Mining the DraCor Bibliography (2015–2025).**
-    In: DH2026: »Engagement«. 27--31 July 2026. Daejeon, South Korea.
-    Book of Abstracts, pp. 515--519.
     ([doi:10.5281/zenodo.22656106](https://doi.org/10.5281/zenodo.22656106))
 -   Viktor J. Illmer, Dîlan Canan Çakir, Frank Fischer, Mark Schwindt, Jonas Rohe:
     **More Plays than Atoms in the Universe: The Digitization of a 19th-Century
@@ -115,20 +122,6 @@ title: Publications
 
 #### 2025
 
--   Günter M. Ziegler, Frank Fischer, Beatrice Gründler, Dennis Mischke,
-    Christoph Schneider, Carolin Odebrecht, Martin Reinhart, Christina Riesenweber,
-    Stephan Völker, Jürgen Christof, Manfred Hauswirth, Ulrich Kintscher,
-    Christoph Harms, Ulrich Dirnagl, Ursula Flitner, Viktor Scholz, Stefan Skupien:
-    **Priorities of the Berlin University Alliance in Implementing the Mission
-    Statement for Open Science.** Working Paper. 25 July 2025.
-    ([doi:10.17169/refubium-49421](https://doi.org/10.17169/refubium-49421))
--   Günter M. Ziegler, Frank Fischer, Beatrice Gründler, Dennis Mischke,
-    Christoph Schneider, Carolin Odebrecht, Martin Reinhart, Christina Riesenweber,
-    Stephan Völker, Jürgen Christof, Manfred Hauswirth, Ulrich Kintscher,
-    Christoph Harms, Ulrich Dirnagl, Ursula Flitner, Viktor Scholz, Stefan Skupien:
-    **Prioritäten der Berlin University Alliance in der Umsetzung des Leitbilds für
-    eine Offene Wissenschaft.** Working Paper. 25 July 2025.
-    ([doi:10.17169/refubium-49556](https://doi.org/10.17169/refubium-49556))
 -   Viktor J. Illmer, Frank Fischer: **Ganz, halb oder gar nicht? Herausforderungen
     und Strategien bei der Veröffentlichung sensibler Forschungsdaten aus einem
     Literaturarchiv.** In: FORGE25: »Daten neu denken«. 24–26 September 2025.
@@ -145,15 +138,29 @@ title: Publications
 -   Peer Trilcke, Ingo Börner, Henny Sluyter-Gäthje, Daniil Skorinkin, Frank Fischer,
     Carsten Milling: **Agentic DraCor and the Art of Docstring Engineering: Evaluating
     MCP-empowered LLM Usage of the DraCor API.** In: DraCor Summit. 1–5 September 2025.
-    Book of Abstracts. Freie Universität Berlin/Potsdam University.
-    (Preprint: <https://www.arxiv.org/abs/2508.13774>)
+    Book of Abstracts. Freie Universität Berlin/University of Potsdam.
+    (Preprint: <https://arxiv.org/abs/2508.13774>)
+-   Günter M. Ziegler, Frank Fischer, Beatrice Gründler, Dennis Mischke,
+    Christoph Schneider, Carolin Odebrecht, Martin Reinhart, Christina Riesenweber,
+    Stephan Völker, Jürgen Christof, Manfred Hauswirth, Ulrich Kintscher,
+    Christoph Harms, Ulrich Dirnagl, Ursula Flitner, Viktor Scholz, Stefan Skupien:
+    **Priorities of the Berlin University Alliance in Implementing the Mission
+    Statement for Open Science.** Working Paper. 25 July 2025.
+    ([doi:10.17169/refubium-49421](https://doi.org/10.17169/refubium-49421))
+-   Günter M. Ziegler, Frank Fischer, Beatrice Gründler, Dennis Mischke,
+    Christoph Schneider, Carolin Odebrecht, Martin Reinhart, Christina Riesenweber,
+    Stephan Völker, Jürgen Christof, Manfred Hauswirth, Ulrich Kintscher,
+    Christoph Harms, Ulrich Dirnagl, Ursula Flitner, Viktor Scholz, Stefan Skupien:
+    **Prioritäten der Berlin University Alliance in der Umsetzung des Leitbilds für
+    eine Offene Wissenschaft.** Working Paper. 25 July 2025.
+    ([doi:10.17169/refubium-49556](https://doi.org/10.17169/refubium-49556))
 -   Jonas Rohe, Viktor J. Illmer, Lisa Poggel, Frank Fischer: **Wikipedia as an
     Echo Chamber of Canonicity: 1001 Books You Must Read Before You Die.** In:
     DH2025: »Accessibility and Citizenship«. 14--18 July 2025. Universidade
     NOVA de Lisboa. Book of Abstracts, pp. 463–467.
     ([doi:10.5281/zenodo.17736224](https://doi.org/10.5281/zenodo.17736224))
 -   Sandra Balck, Janis Dähne, Fabian Etling, Frank Fischer, Steffen Frenzel,
-    Brigitte Grote, Sascha Hesse, Paul Molitor, Marcus Pöckelmann, Jörg Ritter,
+    Brigitte Grote, Sascha Heße, Paul Molitor, Marcus Pöckelmann, Jörg Ritter,
     Yashee Singh, Manfred Stede: **Collation of Multilingual Versions of a Text:
     Necessity, Approach, Challenges.** In: DH2025: »Accessibility and Citizenship«.
     14--18 July 2025. Universidade NOVA de Lisboa. Book of Abstracts, pp. 412–416.
@@ -185,8 +192,8 @@ title: Publications
     Lilly Welz: **Univariate Statistical Analysis of a Non-Canonical Literary
     Genre: Quantifying German-Language One-Act Plays (1740–1850).** In:
     Proceedings of the 5th Conference on Computational Humanities Research
-    (CHR 2024). 4–6 December 2024. Aarhus, Denmark. Book of Abstracts,
-    pp. 1158–1174. (URL: <https://ceur-ws.org/Vol-3834/paper86.pdf>)
+    (CHR 2024). CEUR Workshop Proceedings. Vol. 3834 (2024), pp. 1158–1174.
+    (URL: <https://ceur-ws.org/Vol-3834/paper86.pdf>)
 -   Frank Fischer, Carsten Milling, Jan Jokisch, Peer Trilcke: **French Drama
     in TEI: A Workflow for the Continuous Integration of the »Théâtre classique«
     Corpus into the DraCor Infrastructure.** In: TEI2024: »Texts, Languages, and
@@ -200,7 +207,7 @@ title: Publications
     ([doi:10.5281/zenodo.13883242](https://doi.org/10.5281/zenodo.13883242))
 -   Julia Jennifer Beine, Frank Fischer, Viktor J. Illmer: **Just the Type:
     Analysing Character Typology in Roman Comedy with RomDraCor.**
-    In: DH2024: »Reinvention & Responsibility«. 6--10 August 2024.
+    In: DH2024: »Reinvention & Responsibility«. 6--9 August 2024.
     George Mason University, Arlington, VA. Book of Abstracts.
     ([doi:10.5281/zenodo.13801481](https://doi.org/10.5281/zenodo.13801481))
 -   Peer Trilcke, Evgeniya Ustinova, Ingo Börner, Frank Fischer, Carsten Milling:
@@ -252,7 +259,7 @@ title: Publications
     Italian-American Literature?« Extracting and Analyzing Target Entities
     of Vossian Antonomasia.** In: Proceedings of the 7th Joint SIGHUM
     Workshop on Computational Linguistics for Cultural Heritage, Social
-    Sciences, Humanities and Literature (SIGHUM 2023), pp. 110--115.
+    Sciences, Humanities and Literature (LaTeCH-CLfL 2023), pp. 110--115.
     Dubrovnik, Croatia. Association for Computational Linguistics.
     ([doi:10.18653/v1/2023.latechclfl-1.12](https://doi.org/10.18653/v1/2023.latechclfl-1.12))
 -   Michel Schwab, Frank Fischer: **»Die Greta Garbo der Leichtathletik«.
@@ -287,7 +294,7 @@ title: Publications
     Español« en la plataforma »DraCor«.** In: María Ángela Celis Sánchez
     (ed.): Las humanidades digitales como expresión y estudio del
     patrimonio digital. Cuenca: Ediciones de la Universidad de
-    Castilla--La Mancha 2021 \[recte: 2022\], pp. 273--282.
+    Castilla-La Mancha 2021 \[recte: 2022\], pp. 273--282.
     ([doi:10.17169/refubium-38797](https://doi.org/10.17169/refubium-38797))
 -   Tanja Wissik, Leon Wessels, Frank Fischer: **The DH Course Registry:
     A Piece of the Puzzle in CLARIN’s Technical and Knowledge
@@ -340,8 +347,8 @@ title: Publications
 #### 2021
 
 -   Frank Fischer: **Stahlpanzer gegen Müllner gegen Vieweg. Eine Episode
-    aus der Endphase des Schicksalsdramas.** In: Weimarer Beiträge 67.4
-    (2021), pp. 601--613.
+    aus der Endphase des Schicksalsdramas.** In: Weimarer Beiträge. Vol. 67 (2021),
+    No. 4, pp. 601--613.
     ([doi:10.17169/refubium-42185](https://doi.org/10.17169/refubium-42185))
 -   Daniil Skorinkin, Anastasia Khorosheva, Frank Fischer:
     **How to Get 90,000 Readers Interested in Digital Humanities:
@@ -414,7 +421,7 @@ title: Publications
     Times«, 1987--2007.** In: Digital Scholarship in the Humanities.
     Vol. 35, No. 1 (April 2020). Oxford University Press 2020,
     pp. 34--42.
-    ([doi:10.1093/llc/fqy087](https://www.doi.org/10.1093/llc/fqy087))
+    ([doi:10.1093/llc/fqy087](https://doi.org/10.1093/llc/fqy087))
     (Preprint: <https://arxiv.org/abs/1902.06428>)
 
 #### 2019
@@ -425,14 +432,15 @@ title: Publications
 -   Michel Schwab, Robert Jäschke, Frank Fischer, Jannik Strötgen: **»A
     Buster Keaton of Linguistics«: First Automated Approaches for the
     Extraction of Vossian Antonomasia.** In: Proceedings of the 2019
-    Conference on Empirical Methods in Natural Language Processing
-    (EMNLP). Association for Computational Linguistics 2019.
+    Conference on Empirical Methods in Natural Language Processing and
+    the 9th International Joint Conference on Natural Language Processing
+    (EMNLP-IJCNLP). Association for Computational Linguistics 2019, pp. 6238--6243.
     ([doi:10.18653/v1/D19-1647](https://doi.org/10.18653/v1/D19-1647))
 -   Frank Fischer, Susanne Haaf, Marius Hug: **The Best of Three Worlds:
     Mutual Enhancement of Corpora of Dramatic Texts (GerDraCor, German
     Text Archive, TextGrid Repository).** In: CLARIN Annual
-    Conference 2019. 30 September--2 October 2019. University of
-    Leipzig. Proceedings. Edited by Kiril Simov and Maria Eskevich.
+    Conference 2019. 30 September--2 October 2019. Leipzig
+    University. Proceedings. Edited by Kiril Simov and Maria Eskevich.
     (URL:
     <https://office.clarin.eu/v/CE-2019-1512_CLARIN2019_ConferenceProceedings.pdf#page=104>)
 -   Daria Maximova, Frank Fischer: **Using Machine Learning for the
@@ -491,44 +499,43 @@ title: Publications
     University of Ireland, Galway. (URL:
     <https://eadh2018.exordo.com/files/papers/79/final_draft/Stage_Directions_for_EADH_Conference.pdf>)
 -   Irina Pavlova, Frank Fischer: **Topic Modeling 200 Years of Russian
-    Drama.** EADH2018: »Data in Digital Humanities«. 7--9 December 2018.
+    Drama.** In: EADH2018: »Data in Digital Humanities«. 7--9 December 2018.
     National University of Ireland, Galway. (URL:
     <https://eadh2018.exordo.com/files/papers/158/final_draft/Pavlova___Fischer_-_Topic_Modeling_-_EADH_conference.pdf>)
 -   Frank Fischer, Peer Trilcke, Christopher Kittel, Carsten Milling,
     Daniil Skorinkin: **To Catch a Protagonist: Quantitative Dominance
     Relations in German-Language Drama (1730--1930).** In: DH2018:
-    »Puentes/Bridges«. 26--29 June 2018. Book of Abstracts / Libro de
-    resúmenes. Mexico: Red de Humanidades Digitales A. C., pp. 193–201. (URL:
+    »Puentes/Bridges«. 26--29 June 2018. Mexico: Red de Humanidades Digitales A. C.
+    Book of Abstracts / Libro de resúmenes, pp. 193–201. (URL:
     <https://dh2018.adho.org/wp-content/uploads/2018/06/dh2018_abstracts.pdf#page=193>)
 -   Boris Orekhov, Frank Fischer: **The 91st Volume -- How the Digitised
     Index for the Collected Works of Leo Tolstoy Adds a New Angle for
-    Research.** In: DH2018: »Puentes/Bridges«. 26--29 June 2018. Book of
-    Abstracts / Libro de resúmenes, pp. 465–466. Mexico: Red de Humanidades
-    Digitales A. C. (URL:
+    Research.** In: DH2018: »Puentes/Bridges«. 26--29 June 2018. Mexico:
+    Red de Humanidades Digitales A. C. Book of Abstracts / Libro de
+    resúmenes, pp. 465–466. (URL:
     <https://dh2018.adho.org/wp-content/uploads/2018/06/dh2018_abstracts.pdf#page=465>)
 -   Daniil Skorinkin, Frank Fischer: **Measuring the ›Epification‹ of
     Drama.** In: Applications in Cultural Evolution: Arts, Languages,
     Technologies. 6--8 June 2018. Conference abstracts. University of
-    Tartu, pp. 46--48. (URL:
-    [https://cultevol.ut.ee/files/abstract\_book\_applications\_in\_cultural\_evolution.pdf](https://cultevol.ut.ee/files/abstract_book_applications_in_cultural_evolution.pdf#page=47))
+    Tartu, pp. 46--48. (URL: <https://cultevol.ut.ee/wp-content/uploads/sites/267/skorinkin_pub.pdf>)
 -   Daniil Skorinkin, Frank Fischer, German Palchikov: **Building a
     Corpus for the Quantitative Research of Russian Drama: Composition,
     Structure, Case Studies.** In: Computational Linguistics and
     Intellectual Technologies. Proceedings of the International
-    Conference »Dialogue 2018«. 30 May---2 June 2018. Moscow. (URL:
+    Conference »Dialogue 2018«. 30 May--2 June 2018. Moscow. (URL:
     <https://publications.hse.ru/pubs/share/direct/220818959.pdf>)
 -   Frank Fischer, Robert Jäschke: **Liebe und Tod in der Deutschen
     Nationalbibliothek: Der DNB-Katalog als Forschungsobjekt der
     digitalen Literaturwissenschaft.** In: DHd2018: »Kritik der
-    digitalen Vernunft«. 26 February--2 March 2018, University
+    digitalen Vernunft«. 26 February--2 March 2018. University
     of Cologne. Book of Abstracts, pp. 261--266.
     ([doi:10.5281/zenodo.4622376](https://doi.org/10.5281/zenodo.4622376))
 -   Ingo Börner, Frank Fischer, Angelika Hechtl, Robert Jäschke,
     Peer Trilcke: **Cäsar Flaischlens »Graphische Litteratur-Tafel« –
     digitale Erschließung einer großformatigen Karte zur Deutschen
     Literatur.** In: DHd2018: »Kritik der
-    digitalen Vernunft«. 26 February--2 March 2018, University
-    of Cologne. Book of Abstracts, pp. 261--266.
+    digitalen Vernunft«. 26 February--2 March 2018. University
+    of Cologne. Book of Abstracts, pp. 153--156.
     ([doi:10.5281/zenodo.4622336](https://doi.org/10.5281/zenodo.4622336))
 -   Peer Trilcke, Frank Fischer: **Literaturwissenschaft als Hackathon.
     Zur Praxeologie der Digital Literary Studies und ihren epistemischen
@@ -550,7 +557,7 @@ title: Publications
     Paula Wojcik, Sophie Picard: Klassiker@wikipedia. Klassikforschung
     und digital humanities. Ein Kommentar zur Studie »World Literature
     According to Wikipedia«. In: Paula Wojcik, Stefan Matuschek, Sophie
-    Picard, Monika Wolting: Klassik als kulturelle Praxis -- funktional,
+    Picard, Monika Wolting (eds.): Klassik als kulturelle Praxis -- funktional,
     intermedial, transkulturell. Berlin: De Gruyter 2019, pp. 151--166.
     ([doi:10.1515/9783110615760-010](https://doi.org/10.1515/9783110615760-010).
     See [Google
@@ -594,10 +601,10 @@ title: Publications
     Christopher Kittel: **Netzwerkdynamik, Plotanalyse -- Zur
     Visualisierung und Berechnung der ›progressiven Strukturierung‹
     literarischer Texte.** In: DHd2017: »Digitale Nachhaltigkeit«.
-    13--18 February 2017. Book of Abstracts. University of Bern,
+    13--18 February 2017. University of Bern. Book of Abstracts,
     pp. 175--180.
     ([doi:10.5281/zenodo.4622799](https://doi.org/10.5281/zenodo.4622799))
--   Frank Fischer, Jannik Strötgen: Corpus of German-Language Fiction (txt).
+-   Frank Fischer, Jannik Strötgen: **Corpus of German-Language Fiction (txt).**
     In: Figshare, 6 January 2017. Dataset.
     ([doi:10.6084/m9.figshare.4524680](https://doi.org/10.6084/m9.figshare.4524680))
 
@@ -605,20 +612,20 @@ title: Publications
 
 -   Peer Trilcke, Frank Fischer: **Fernlesen mit Foucault? Überlegungen
     zur Praxis des distant reading und zur Operationalisierung von
-    Foucaults Diskursanalyse.** In: Le foucaldien, 2(1), 6. 2016.
+    Foucaults Diskursanalyse.** In: Le foucaldien. Vol. 2 (2016), No. 1.
     ([doi:10.16995/lefou.15](https://doi.org/10.16995/lefou.15))
 -   Peer Trilcke, Frank Fischer, Mathias Göbel, Dario Kampkaspar,
     Christopher Kittel: **Theatre Plays as ›Small Worlds‹? Network Data
-    on the History and Typology of German Drama, 1730-1930.** In:
-    Digital Humanities 2016. Conference Abstracts. Jagiellonian
-    University & Pedagogical University, Kraków, pp. 385--387. (URL:
+    on the History and Typology of German Drama, 1730--1930.** In:
+    DH2016. 11--16 July 2016. Jagiellonian University & Pedagogical
+    University, Kraków. Conference Abstracts, pp. 385--387. (URL:
     <https://dh2016.adho.org/abstracts/360>)
 -   Peer Trilcke, Frank Fischer, Mathias Göbel, Dario Kampkaspar:
     **Dramen als ›small worlds‹? Netzwerkdaten zur Geschichte und
     Typologie deutschsprachiger Dramen 1730--1930.** In: DHd2016:
     »Modellierung -- Vernetzung -- Visualisierung: Die Digital
     Humanities als fächerübergreifendes Forschungsparadigma«. 7--12
-    March 2016. University of Leipzig. Book of Abstracts, pp. 255--258.
+    March 2016. Leipzig University. Book of Abstracts, pp. 255--258.
     ([doi:10.5281/zenodo.3526422](https://doi.org/10.5281/zenodo.3526422))
 
 #### 2015
@@ -627,7 +634,7 @@ title: Publications
     española (aplicación para Android e iOS).** In: HDH2015:
     »Innovación, globalización e Impacto«. 5--7 October 2015. UNED,
     Madrid. (URL:
-    <http://e-spacio.uned.es/congresosuned/index.php/hdh2015/hdh2015/paper/downloadSuppFile/57/27>)
+    <https://web.archive.org/web/20201030113659/http://e-spacio.uned.es/congresosuned/index.php/hdh2015/hdh2015/paper/downloadSuppFile/57/27>)
     \[Best Long Paper Award 🏆\]
 -   Frank Fischer, Jannik Strötgen: **When Does German Literature Take
     Place? On the Analysis of Temporal Expressions in Large Corpora.**
