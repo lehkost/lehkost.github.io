@@ -81,8 +81,8 @@ title: Publications
     Überschwemmungs- und Hochwasserszenarien in deutschsprachigen Einaktern
     um 1800.** In: Katharina Fürholzer, Marcella Fassio (eds.):
     Klima-Literatur im Wandel der Zeit. Der literarische Kanon aus
-    Perspektive des Ecocriticism. Bielefeld: transcript 2026,
-    pp. 163–184.
+    Perspektive des Ecocriticism. Bielefeld: transcript 2026, pp. 163–184.
+    ([doi:10.14361/9783839478516-161](https://doi.org/10.14361/9783839478516-161))
 -   Dîlan Canan Çakir, Viktor J. Illmer, Frank Fischer:
     **[May Ayim in der Wikipedia. Digitale Präsenz unter den Bedingungen verteilter Kuratierung.](https://muse.jhu.edu/article/1004419)**
     \[May Ayim in Wikipedia: Digital Presence under the Conditions of Distributed Curation.\]

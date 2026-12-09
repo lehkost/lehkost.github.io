@@ -3,9 +3,21 @@ layout: page
 title: Talks/Slides
 ---
 
-Invited talks, conference, workshop slides, introductions.
+Invited talks, conferences, workshop slides, introductions.
 
 ### 2027
+
+<small>2025-03-04 · Marburg University 🇩🇪 ([DHd2027](https://www.conftool.net/dhd2027/index.php?page=browseSessions&form_date=2027-03-04&mode=table&presentations=show))</small><br />
+Kanon durch Abstimmung. Literarische Bestenlisten und die Rolle von Co-Voting-Communitys
+
+<small>2025-03-03 · Marburg University 🇩🇪 ([DHd2027](https://www.conftool.net/dhd2027/index.php?page=browseSessions&form_date=2027-03-03&mode=table&presentations=show))</small><br />
+Perseus meets DraCor: Adapting Greek Drama from Perseus for DraCor
+
+<small>2025-03-03 · Marburg University 🇩🇪 ([DHd2027](https://www.conftool.net/dhd2027/index.php?page=browseSessions&form_date=2027-03-03&mode=table&presentations=show))</small><br />
+Weltkriegsdramen digital. Von der Bibliografie zum nachnutzbaren Datensatz
+
+<small>2025-03-03 · Marburg University 🇩🇪 ([DHd2027](https://www.conftool.net/dhd2027/index.php?page=browseSessions&form_date=2027-03-03&mode=table&presentations=show))</small><br />
+Closing the Gap: Endlich mal ein komparatistisches Panel!
 
 <small>2027-01-04 · Freie Universität Berlin 🇩🇪 ([GiK](https://www.fu-berlin.de/studium/studienangebot/grundstaendige/geisteswissenschaften-im-interdisziplinaeren-kontext/index.html)-Vorlesungsreihe »Einführung in das geisteswissenschaftliche Arbeiten und Schreiben«)</small><br />
 Praxis der Geisteswissenschaften: ›Recherche‹ (aktualisierter Vortrag vom vorletzten Jahr)
